@@ -15,8 +15,6 @@
 
 Full-stack elder-care dashboard built as my Marcy Lab capstone and presented at Cognizant. As product lead, I owned the tech spec, ran stakeholder meetings, and designed an accessible UI for users with cognitive conditions.
 
-🔗 [Live demo](https://kin-frontend.onrender.com/)
-
 ### [Pocket Watch](https://github.com/The-Marcy-Lab-School-Assignments/full-stack-project-remix-DarlinHolguin): Expense Tracker
 
 A full-stack expense tracker for building healthier spending habits.
